@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Bank Marketing Prediction</title>
+
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Bank Marketing Prediction</h1>
+
+    <p>
+        Predict whether a customer is likely to subscribe
+        to the bank's marketing campaign.
+    </p>
+
+    <form id="predictionForm">
+
+        <!-- Age -->
+        <label for="age">Age</label>
+        <input
+            type="number"
+            id="age"
+            min="18"
+            max="100"
+            required
+        >
+
+
+        <!-- Job -->
+        <label for="job">Job</label>
+        <select id="job" required>
+            <option value="admin.">Admin</option>
+            <option value="blue-collar">Blue Collar</option>
+            <option value="entrepreneur">Entrepreneur</option>
+            <option value="housemaid">Housemaid</option>
+            <option value="management">Management</option>
+            <option value="retired">Retired</option>
+            <option value="self-employed">Self Employed</option>
+            <option value="services">Services</option>
+            <option value="student">Student</option>
+            <option value="technician">Technician</option>
+            <option value="unemployed">Unemployed</option>
+            <option value="unknown">Unknown</option>
+        </select>
+
+
+        <!-- Marital Status -->
+        <label for="marital">Marital Status</label>
+        <select id="marital" required>
+            <option value="married">Married</option>
+            <option value="single">Single</option>
+            <option value="divorced">Divorced</option>
+            <option value="unknown">Unknown</option>
+        </select>
+
+
+        <!-- Education -->
+        <label for="education">Education</label>
+        <select id="education" required>
+            <option value="basic.4y">Basic 4y</option>
+            <option value="basic.6y">Basic 6y</option>
+            <option value="basic.9y">Basic 9y</option>
+            <option value="high.school">High School</option>
+            <option value="illiterate">Illiterate</option>
+            <option value="professional.course">Professional Course</option>
+            <option value="university.degree">University Degree</option>
+            <option value="unknown">Unknown</option>
+        </select>
+
+
+        <!-- Default -->
+        <label for="default">Default</label>
+        <select id="default" required>
+            <option value="no">No</option>
+            <option value="yes">Yes</option>
+            <option value="unknown">Unknown</option>
+        </select>
+
+
+        <!-- Housing Loan -->
+        <label for="housing">Housing Loan</label>
+        <select id="housing" required>
+            <option value="yes">Yes</option>
+            <option value="no">No</option>
+            <option value="unknown">Unknown</option>
+        </select>
+
+
+        <!-- Personal Loan -->
+        <label for="loan">Personal Loan</label>
+        <select id="loan" required>
+            <option value="no">No</option>
+            <option value="yes">Yes</option>
+            <option value="unknown">Unknown</option>
+        </select>
+
+
+        <!-- Contact -->
+        <label for="contact">Contact</label>
+        <select id="contact" required>
+            <option value="cellular">Cellular</option>
+            <option value="telephone">Telephone</option>
+            <option value="unknown">Unknown</option>
+        </select>
+
+
+        <!-- Month -->
+        <label for="month">Month</label>
+        <select id="month" required>
+            <option value="jan">Jan</option>
+            <option value="feb">Feb</option>
+            <option value="mar">Mar</option>
+            <option value="apr">Apr</option>
+            <option value="may">May</option>
+            <option value="jun">Jun</option>
+            <option value="jul">Jul</option>
+            <option value="aug">Aug</option>
+            <option value="sep">Sep</option>
+            <option value="oct">Oct</option>
+            <option value="nov">Nov</option>
+            <option value="dec">Dec</option>
+        </select>
+
+
+        <!-- Day of Week -->
+        <label for="day_of_week">Day of Week</label>
+        <select id="day_of_week" required>
+            <option value="mon">Monday</option>
+            <option value="tue">Tuesday</option>
+            <option value="wed">Wednesday</option>
+            <option value="thu">Thursday</option>
+            <option value="fri">Friday</option>
+        </select>
+
+
+        <!-- Duration -->
+        <label for="duration">Duration</label>
+        <input
+            type="number"
+            id="duration"
+            min="0"
+            required
+        >
+
+
+        <!-- Campaign -->
+        <label for="campaign">Campaign</label>
+        <input
+            type="number"
+            id="campaign"
+            min="1"
+            required
+        >
+
+
+        <!-- Pdays -->
+        <label for="pdays">Pdays</label>
+        <input
+            type="number"
+            id="pdays"
+            min="0"
+            required
+        >
+
+
+        <!-- Previous -->
+        <label for="previous">Previous</label>
+        <input
+            type="number"
+            id="previous"
+            min="0"
+            required
+        >
+
+
+        <!-- Poutcome -->
+        <label for="poutcome">Poutcome</label>
+        <select id="poutcome" required>
+            <option value="nonexistent">Nonexistent</option>
+            <option value="failure">Failure</option>
+            <option value="success">Success</option>
+        </select>
+
+
+        <!-- Employment Variation Rate -->
+        <label for="emp_var_rate">Employment Variation Rate</label>
+        <input
+            type="number"
+            step="any"
+            id="emp_var_rate"
+            required
+        >
+
+
+        <!-- Consumer Price Index -->
+        <label for="cons_price_idx">Consumer Price Index</label>
+        <input
+            type="number"
+            step="any"
+            id="cons_price_idx"
+            required
+        >
+
+
+        <!-- Consumer Confidence Index -->
+        <label for="cons_conf_idx">Consumer Confidence Index</label>
+        <input
+            type="number"
+            step="any"
+            id="cons_conf_idx"
+            required
+        >
+
+
+        <!-- Euribor 3 Month Rate -->
+        <label for="euribor3m">Euribor 3 Month Rate</label>
+        <input
+            type="number"
+            step="any"
+            id="euribor3m"
+            required
+        >
+
+
+        <!-- Number Employed -->
+        <label for="nr_employed">Number Employed</label>
+        <input
+            type="number"
+            step="any"
+            id="nr_employed"
+            required
+        >
+
+
+        <button type="submit">
+            Predict
+        </button>
+
+    </form>
+
+
+    <div id="result"></div>
+
+</div>
+
+
+<script src="/static/script.js"></script>
+
+</body>
+</html>
