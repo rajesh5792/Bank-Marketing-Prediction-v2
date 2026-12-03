@@ -216,7 +216,7 @@ Precision, recall and F1-score refer to the positive subscription class.
 | Baseline Random Forest | 91.26% | 65.76% | 46.77% | 54.66% |
 | Class-weighted Random Forest | 91.04% | 66.67% | 40.95% | 50.73% |
 | Logistic Regression | 90.94% | 66.08% | 40.30% | 50.07% |
-| Random Forest + SMOTE | 90.84% | 62.63% | 46.23% | 53.53% |
+| Random Forest + SMOTE | 90.84% | 62.63% | 46.23% | 53.19% |
 | Tuned Random Forest | 91.07% | 63.87% | 47.63% | 54.57% |
 
 ### Selected Model
@@ -302,6 +302,11 @@ Bank-Marketing-Prediction-v2/
 │   ├── model_loader.py
 │   ├── predict.py
 │   └── schemas.py
+|
+├── assets/
+│   ├── application_interface.png
+│   ├── prediction_result.png
+│   └── swagger_api.png
 │
 ├── data/
 │   └── bank-additional-full.csv
