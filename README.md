@@ -505,7 +505,7 @@ The example response is illustrative and is not a verified result for the exampl
 The web interface allows users to enter customer attributes,
 marketing campaign information and economic indicators.
 
-![Application Interface](assets\application_interface.png)
+![Application Interface](assets/application_interface.png)
 
 ### Prediction Results
 
@@ -513,7 +513,7 @@ The trained machine learning pipeline processes the submitted
 information and returns the predicted subscription class
 along with its estimated probability.
 
-![Prediction Result](assets\prediction_result.png)
+![Prediction Result](assets/prediction_result.png)
 
 ### Interactive API Documentation
 
